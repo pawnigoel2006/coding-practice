@@ -1,2 +1,2 @@
 # coding-practice
-coding practice in python Python, Java and others.
+coding practice in Python, Java and others.
